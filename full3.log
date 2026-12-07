@@ -1,2 +1,0 @@
-nohup: ignoring input
-Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 23/103 [00:00<00:00, 215.87it/s]Loading weights:  44%|████▎     | 45/103 [00:00<00:00, 136.88it/s]Loading weights:  59%|█████▉    | 61/103 [00:00<00:00, 132.07it/s]Loading weights:  86%|████████▋ | 89/103 [00:00<00:00, 177.24it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 187.88it/s]

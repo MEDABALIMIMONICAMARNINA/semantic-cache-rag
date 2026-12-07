@@ -1,33 +1,0 @@
-nohup: ignoring input
-Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  14%|█▎        | 14/103 [00:00<00:00, 128.81it/s]Loading weights:  26%|██▌       | 27/103 [00:02<00:06, 11.15it/s] Loading weights: 100%|██████████| 103/103 [00:02<00:00, 47.68it/s]
-23/44 correct=1 50s  What caused the loss of Space Shuttle Columbia in 2003?
-  attempt 1 failed: ReadTimeout: timed out
-24/44 correct=1 353s  Which two planets did Voyager 2 visit that Voyager 1 di
-  attempt 1 failed: ReadTimeout: timed out
-25/44 correct=1 339s  Explain what the International Space Station is and whi
-26/44 correct=1 65s  Why was the early Hubble imagery flawed and how was it 
-27/44 correct=1 75s  What was the Viking program looking for on Mars?
-28/44 correct=1 67s  How did the Space Race begin and which country launched
-29/44 correct=1 64s  Compare Falcon 9 and Saturn V in terms of reusability.
-30/44 correct=1 86s  Which mission studied Saturn and its moons, and what di
-31/44 correct=1 63s  What is the Artemis program and what does it aim to do?
-32/44 correct=1 93s  In what year did Spirit and Opportunity land on Mars?
-33/44 correct=0 26s  What was the date of the first crewed lunar landing?
-34/44 correct=1 26s  Name the first human being to set foot on the lunar sur
-35/44 correct=1 28s  Which cosmonaut was the first person to travel to space
-36/44 correct=0 27s  What was the first man-made object placed in Earth orbi
-37/44 correct=1 29s  Which animal was sent into orbit aboard Sputnik 2?
-38/44 correct=0 26s  Who became the first American woman to fly to space?
-39/44 correct=1 28s  What launch vehicle carried astronauts to the Moon in t
-40/44 correct=1 90s  Which orbiting observatory launched in 1990 and was lat
-41/44 correct=1 86s  Which Russian space station was brought down in 2001?
-42/44 correct=1 92s  Which country landed a spacecraft near the Moon's south
-43/44 correct=1 0s  Which Mars rover touched down in 2012?
-44/44 correct=1 30s  Which probe did NASA send past Pluto in 2015?
-
-=== summary: results/full.csv ===
-questions: 44
-accuracy:  86.4%
-total simulated cost: $ 0.0283
-cost per request:     $ 0.000643
-latency p50 / p95 (ms): 62599 / 116599
