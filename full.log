@@ -1,0 +1,82 @@
+nohup: ignoring input
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  72%|███████▏  | 74/103 [00:00<00:00, 730.52it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 800.48it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1/44 correct=1 36s  When did Apollo 11 land on the Moon?
+2/44 correct=1 28s  Who was the first person to walk on the Moon?
+3/44 correct=0 2s  Who was the first human in space?
+4/44 correct=1 102s  What was the first artificial satellite launched into o
+5/44 correct=1 117s  Which dog was the first animal to orbit Earth?
+6/44 correct=0 33s  Who was the first American woman in space?
+7/44 correct=1 108s  Who was the first American to orbit the Earth?
+8/44 correct=1 103s  Which rocket launched the Apollo missions to the Moon?
+9/44 correct=1 33s  Which space telescope was launched in 1990?
+10/44 correct=1 23s  Who was the first woman in space?
+11/44 correct=1 99s  Which Apollo mission suffered an oxygen tank explosion?
+12/44 correct=0 107s  Which Soviet and Russian space station was deorbited in
+13/44 correct=1 32s  Which country's Chandrayaan-3 landed near the lunar sou
+14/44 correct=1 111s  What was the first US space station, launched in 1973?
+15/44 correct=1 117s  Which rover landed on Mars in 2012?
+16/44 correct=1 113s  Which probe launched in 1977 is the farthest human-made
+17/44 correct=1 33s  Which space telescope launched in December 2021?
+18/44 correct=1 88s  Which company built the Falcon 9?
+19/44 correct=1 36s  Which probe flew past Pluto in 2015?
+20/44 correct=1 98s  Which planet does the moon Europa orbit?
+21/44 correct=1 10s  Why did Apollo 13 not land on the Moon?
+22/44 correct=1 228s  Explain what caused the Space Shuttle Challenger disast
+Traceback (most recent call last):
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 136, in handle_request
+    raise exc
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_backends/sync.py", line 126, in read
+    with map_exceptions(exc_map):
+  File "/usr/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/semantic-cache-rag/eval.py", line 32, in <module>
+    res = answer(r["question"])
+  File "/root/semantic-cache-rag/app/pipeline.py", line 25, in answer
+    out = generate(query, chunks, SMALL_MODEL if route == "simple" else LARGE_MODEL)
+  File "/root/semantic-cache-rag/app/llm.py", line 15, in generate
+    r = httpx.post(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_api.py", line 304, in post
+    return request(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_api.py", line 109, in request
+    return client.request(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+  File "/usr/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout: timed out

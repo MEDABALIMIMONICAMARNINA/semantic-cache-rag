@@ -1,0 +1,45 @@
+question,category,correct,latency_ms,tokens_in,tokens_out,cost,model,answer
+When did Apollo 11 land on the Moon?,simple,1,10441,909,19,0.000928,llama3.2:3b,"Apollo 11 landed on the Moon on July 20, 1969 [2]."
+Who was the first person to walk on the Moon?,simple,1,4770,911,15,0.000926,llama3.2:3b,Neil Armstrong was the first person to walk on the Moon [1].
+Who was the first human in space?,simple,1,5154,962,15,0.000977,llama3.2:3b,Yuri Gagarin was the first human in space [2].
+What was the first artificial satellite launched into orbit?,simple,1,5399,954,17,0.000971,llama3.2:3b,Sputnik 1 was the first artificial satellite launched into orbit [1].
+Which dog was the first animal to orbit Earth?,simple,1,4513,951,13,0.000964,llama3.2:3b,Laika was the first animal to orbit Earth [2].
+Who was the first American woman in space?,simple,1,48461,929,14,0.000943,llama3.2:3b,Sally Ride was the first American woman in space [2].
+Who was the first American to orbit the Earth?,simple,1,2850,946,6,0.000952,llama3.2:3b,John Glenn [2].
+Which rocket launched the Apollo missions to the Moon?,simple,1,3481,902,8,0.00091,llama3.2:3b,The Saturn V rocket [1].
+Which space telescope was launched in 1990?,simple,1,4811,921,15,0.000936,llama3.2:3b,The Hubble Space Telescope was launched in 1990 [1].
+Who was the first woman in space?,simple,1,49907,928,15,0.000943,llama3.2:3b,Valentina Tereshkova was the first woman in space [1].
+Which Apollo mission suffered an oxygen tank explosion?,simple,1,3621,866,12,0.000878,llama3.2:3b,Apollo 13 suffered an oxygen tank explosion [1].
+Which Soviet and Russian space station was deorbited in 2001?,simple,0,3931,934,11,0.000945,llama3.2:3b,I don't know based on the provided documents.
+Which country's Chandrayaan-3 landed near the lunar south pole in 2023?,simple,1,3146,884,5,0.000889,llama3.2:3b,India [1].
+"What was the first US space station, launched in 1973?",simple,1,6108,954,19,0.000973,llama3.2:3b,"Skylab was the first US space station, launched in 1973 [2]."
+Which rover landed on Mars in 2012?,simple,1,5394,1016,14,0.00103,llama3.2:3b,Curiosity rover landed on Mars in 2012 [3].
+Which probe launched in 1977 is the farthest human-made object from Earth?,simple,0,8526,983,22,0.001005,llama3.2:3b,The Voyager program [1] launched in 1977 is the farthest human-made object from Earth.
+Which space telescope launched in December 2021?,simple,1,6810,952,14,0.000966,llama3.2:3b,The James Webb Space Telescope launched in 2021 [1].
+Which company built the Falcon 9?,simple,1,7305,806,12,0.000818,llama3.2:3b,SpaceX built the Falcon 9. [2]
+Which probe flew past Pluto in 2015?,simple,1,4872,1026,7,0.001033,llama3.2:3b,New Horizons [2].
+Which planet does the moon Europa orbit?,simple,1,4306,887,8,0.000895,llama3.2:3b,Europa orbits Jupiter [1].
+Why did Apollo 13 not land on the Moon?,complex,0,12320,893,31,0.000924,llama3.2:3b,"Because the mission was aborted due to an explosion on board, and the crew had to use the lunar module as a lifeboat to return to Earth."
+Explain what caused the Space Shuttle Challenger disaster.,complex,1,19112,926,50,0.000976,llama3.2:3b,"The primary cause of the Space Shuttle Challenger disaster was the failure of the primary and secondary O-ring seals in a joint in the right Space Shuttle Solid Rocket Booster (SRB), which was exacerbated by record-low temperatures on the morning of the launch."
+What caused the loss of Space Shuttle Columbia in 2003?,complex,1,9552,925,34,0.000959,llama3.2:3b,A piece of the insulating foam broke off from the Space Shuttle external tank and struck the thermal protection system tiles on the orbiter's left wing. [1]
+Which two planets did Voyager 2 visit that Voyager 1 did not?,complex,1,7033,995,21,0.001016,llama3.2:3b,"Voyager 2 visited Uranus and Neptune, while Voyager 1 visited Jupiter and Saturn."
+Explain what the International Space Station is and which agencies run it.,complex,1,13426,1028,47,0.001075,llama3.2:3b,"The International Space Station is a space station in low Earth orbit, operated by five partner space agencies: NASA (United States), Roscosmos (Russia), ESA (Europe), JAXA (Japan), and CSA (Canada)."
+Why was the early Hubble imagery flawed and how was it fixed?,complex,1,86454,890,81,0.000971,llama3.2:3b,"The early Hubble imagery was flawed due to a spherical aberration error in the main mirror, which was caused by a reflective null corrector that was not properly designed or tested. The error was fixed by designing new optical components with the same error but in the opposite sense, to be added to the telescope at the servicing mission, effectively acting as ""spectacles"" to correct the spherical aberration."
+What was the Viking program looking for on Mars?,complex,1,66611,742,13,0.000755,llama3.2:3b,The Viking program was looking for signs of life on Mars.
+How did the Space Race begin and which country launched the first satellite?,complex,1,97178,933,79,0.001012,llama3.2:3b,"The Space Race began on July 29, 1955, when the United States announced its intent to launch artificial satellites for the International Geophysical Year, and five days later, the Soviet Union responded by declaring they would also launch a satellite ""in the near future"". The Soviet Union launched the first artificial satellite, Sputnik 1, on October 4, 1957."
+Compare Falcon 9 and Saturn V in terms of reusability.,complex,1,88696,1003,16,0.001019,llama3.2:3b,"Falcon 9 is reusable, while Saturn V was not [2]."
+"Which mission studied Saturn and its moons, and what did it study?",complex,1,125533,1282,37,0.001319,llama3.2:3b,"The Cassini-Huygens mission studied Saturn and its moons, specifically focusing on the planet and its system, including its rings and natural satellites, such as Titan. [3]"
+What is the Artemis program and what does it aim to do?,complex,1,86355,919,32,0.000951,llama3.2:3b,The Artemis program is a Moon exploration program aimed at returning humans to the Moon for the first time since the Apollo program and building a permanent moonbase.
+In what year did Spirit and Opportunity land on Mars?,complex,1,79710,980,10,0.00099,llama3.2:3b,In the year 2004 [1].
+What was the date of the first crewed lunar landing?,paraphrase,1,77677,938,19,0.000957,llama3.2:3b,"The first crewed lunar landing was on July 20, 1969 [3]."
+Name the first human being to set foot on the lunar surface.,paraphrase,1,54531,913,19,0.000932,llama3.2:3b,Neil Armstrong was the first [2] human being to set foot on the lunar surface.
+Which cosmonaut was the first person to travel to space?,paraphrase,1,8309,967,17,0.000984,llama3.2:3b,Yuri Gagarin was the first person to travel to space [2].
+What was the first man-made object placed in Earth orbit?,paraphrase,1,77588,945,19,0.000964,llama3.2:3b,The first man-made object placed in Earth orbit was Sputnik 1 [2].
+Which animal was sent into orbit aboard Sputnik 2?,paraphrase,1,79527,988,14,0.001002,llama3.2:3b,"A Soviet space dog named Laika [1, 3]."
+Who became the first American woman to fly to space?,paraphrase,1,54682,922,16,0.000938,llama3.2:3b,Sally Ride became the first American woman to fly to space [2].
+What launch vehicle carried astronauts to the Moon in the Apollo program?,paraphrase,1,73260,929,11,0.00094,llama3.2:3b,"The Saturn V rocket [1, 3]."
+Which orbiting observatory launched in 1990 and was later repaired by astronauts?,paraphrase,1,53271,943,9,0.000952,llama3.2:3b,The Hubble Space Telescope [2].
+Which Russian space station was brought down in 2001?,paraphrase,1,73727,934,5,0.000939,llama3.2:3b,Mir [1].
+Which country landed a spacecraft near the Moon's south pole in 2023?,paraphrase,1,79590,977,18,0.000995,llama3.2:3b,India landed a spacecraft near the Moon's south pole in 2023 [1].
+Which Mars rover touched down in 2012?,paraphrase,0,55212,969,11,0.00098,llama3.2:3b,I don't know based on the provided documents.
+Which probe did NASA send past Pluto in 2015?,paraphrase,1,76516,983,7,0.00099,llama3.2:3b,New Horizons [1].

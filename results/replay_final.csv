@@ -1,0 +1,45 @@
+question,category,correct,latency_ms,tokens_in,tokens_out,cost,model,route,answer
+When did Apollo 11 land on the Moon?,simple,1,511,0,0,0.0,cache,cache,[3] Apollo 11 landed on the Moon on July 20 at 20:17 UTC.
+Who was the first person to walk on the Moon?,simple,1,83,0,0,0.0,cache,cache,Neil Armstrong was the first person to walk on the Moon [1].
+Who was the first human in space?,simple,1,44,0,0,0.0,cache,cache,Yuri Gagarin was the first human in space [2].
+What was the first artificial satellite launched into orbit?,simple,1,51,0,0,0.0,cache,cache,Sputnik 1 was the first artificial satellite launched into orbit [1].
+Which dog was the first animal to orbit Earth?,simple,1,60,0,0,0.0,cache,cache,Laika was the first animal to orbit Earth [2].
+Who was the first American woman in space?,simple,1,66,0,0,0.0,cache,cache,Sally Ride was the first American woman in space [2].
+Who was the first American to orbit the Earth?,simple,1,89,0,0,0.0,cache,cache,John Glenn [2].
+Which rocket launched the Apollo missions to the Moon?,simple,1,32,0,0,0.0,cache,cache,The Saturn V rocket launched the Apollo missions to the Moon. [1]
+Which space telescope was launched in 1990?,simple,1,31,0,0,0.0,cache,cache,The Hubble Space Telescope was launched in 1990. [1]
+Who was the first woman in space?,simple,1,31,0,0,0.0,cache,cache,Valentina Tereshkova was the first woman in space [1].
+Which Apollo mission suffered an oxygen tank explosion?,simple,1,31,0,0,0.0,cache,cache,Apollo 13 suffered an oxygen tank explosion [1].
+Which Soviet and Russian space station was deorbited in 2001?,simple,0,37933,1868,15,0.0010388,llama3.2:3b,escalated,I don't know based on the provided documents.
+Which country's Chandrayaan-3 landed near the lunar south pole in 2023?,simple,1,1091,0,0,0.0,cache,cache,India's Chandrayaan-3 landed near the lunar south pole in 2023. [1]
+"What was the first US space station, launched in 1973?",simple,1,577,0,0,0.0,cache,cache,"Skylab was the first US space station, launched in 1973 [2]."
+Which rover landed on Mars in 2012?,simple,1,302,0,0,0.0,cache,cache,Curiosity rover landed on Mars in 2012 [3].
+Which probe launched in 1977 is the farthest human-made object from Earth?,simple,0,125,0,0,0.0,cache,cache,The farthest human-made object from Earth is not mentioned in the provided context passages.
+Which space telescope launched in December 2021?,simple,1,60,0,0,0.0,cache,cache,The James Webb Space Telescope [1]
+Which company built the Falcon 9?,simple,1,177,0,0,0.0,cache,cache,SpaceX built the Falcon 9. [2]
+Which probe flew past Pluto in 2015?,simple,1,121,0,0,0.0,cache,cache,New Horizons [1]
+Which planet does the moon Europa orbit?,simple,1,48,0,0,0.0,cache,cache,Europa orbits Jupiter [1].
+Why did Apollo 13 not land on the Moon?,complex,1,40,0,0,0.0,cache,cache,"Because the mission was aborted due to an explosion on board the spacecraft, and the crew had to improvise a plan to return safely to Earth. [1]"
+Explain what caused the Space Shuttle Challenger disaster.,complex,1,39,0,0,0.0,cache,cache,"The primary cause of the Space Shuttle Challenger disaster was the failure of the primary and secondary O-ring seals in a joint in the right Space Shuttle Solid Rocket Booster (SRB), which was exacerbated by record-low temperatures on the morning of the launch."
+What caused the loss of Space Shuttle Columbia in 2003?,complex,1,34,0,0,0.0,cache,cache,A piece of the insulating foam broke off from the Space Shuttle external tank and struck the thermal protection system tiles on the orbiter's left wing. [1]
+Which two planets did Voyager 2 visit that Voyager 1 did not?,complex,1,50,0,0,0.0,cache,cache,"Voyager 2 visited Uranus and Neptune, while Voyager 1 visited Jupiter and Saturn. [2]"
+Explain what the International Space Station is and which agencies run it.,complex,1,42,0,0,0.0,cache,cache,"The International Space Station is a space station in low Earth orbit, operated by five partner space agencies: NASA (United States), Roscosmos (Russia), ESA (Europe), JAXA (Japan), and CSA (Canada)."
+Why was the early Hubble imagery flawed and how was it fixed?,complex,1,93,0,0,0.0,cache,cache,"The early Hubble imagery was flawed due to a spherical aberration error in the main mirror, which was caused by a reflective null corrector that was not properly designed or tested. The error was fixed by designing new optical components with the same error but in the opposite sense, to be added to the telescope at the servicing mission, effectively acting as ""spectacles"" to correct the spherical aberration."
+What was the Viking program looking for on Mars?,complex,1,215,0,0,0.0,cache,cache,The Viking program was looking for signs of life on Mars.
+How did the Space Race begin and which country launched the first satellite?,complex,1,131,0,0,0.0,cache,cache,"The Space Race began on July 29, 1955, when the United States announced its intent to launch artificial satellites for the International Geophysical Year, and five days later, the Soviet Union responded by declaring they would also launch a satellite ""in the near future"". The Soviet Union launched the first artificial satellite, Sputnik 1, on October 4, 1957."
+Compare Falcon 9 and Saturn V in terms of reusability.,complex,1,45,0,0,0.0,cache,cache,"Falcon 9 is reusable, while Saturn V was not [2]."
+"Which mission studied Saturn and its moons, and what did it study?",complex,1,43,0,0,0.0,cache,cache,"The Cassini-Huygens mission studied Saturn and its moons, specifically focusing on the planet and its system, including its rings and natural satellites, such as Titan. [3]"
+What is the Artemis program and what does it aim to do?,complex,1,37,0,0,0.0,cache,cache,The Artemis program is a Moon exploration program aimed at returning humans to the Moon for the first time since the Apollo program and building a permanent moonbase.
+In what year did Spirit and Opportunity land on Mars?,complex,1,39,0,0,0.0,cache,cache,In the year 2004 [1].
+What was the date of the first crewed lunar landing?,paraphrase,1,78,0,0,0.0,cache,cache,"The first crewed lunar landing was on July 20, 1969 [3]."
+Name the first human being to set foot on the lunar surface.,paraphrase,1,35,0,0,0.0,cache,cache,Neil Armstrong was the first [3].
+Which cosmonaut was the first person to travel to space?,paraphrase,1,38,0,0,0.0,cache,cache,Yuri Gagarin was the first person to travel to space [2].
+What was the first man-made object placed in Earth orbit?,paraphrase,1,40,0,0,0.0,cache,cache,The first man-made object placed in Earth orbit was Sputnik 1 [2].
+Which animal was sent into orbit aboard Sputnik 2?,paraphrase,1,34,0,0,0.0,cache,cache,Laika was sent into orbit aboard Sputnik 2. [2]
+Who became the first American woman to fly to space?,paraphrase,1,32,0,0,0.0,cache,cache,Sally Ride became the first American woman to fly to space [2].
+What launch vehicle carried astronauts to the Moon in the Apollo program?,paraphrase,1,34,0,0,0.0,cache,cache,"The Saturn V rocket [1, 3]."
+Which orbiting observatory launched in 1990 and was later repaired by astronauts?,paraphrase,0,38,0,0,0.0,cache,cache,The Orbiting Astronomical Observatory (OAO) program.
+Which Russian space station was brought down in 2001?,paraphrase,1,6446,1868,9,0.0010328,llama3.2:3b,escalated,Mir [1].
+Which country landed a spacecraft near the Moon's south pole in 2023?,paraphrase,1,654,0,0,0.0,cache,cache,India landed a spacecraft near the Moon's south pole in 2023.
+Which Mars rover touched down in 2012?,paraphrase,1,226,0,0,0.0,cache,cache,Curiosity rover landed on Mars in 2012 [3].
+Which probe did NASA send past Pluto in 2015?,paraphrase,1,56,0,0,0.0,cache,cache,New Horizons [1]

@@ -1,0 +1,59 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  21%|██▏       | 22/103 [00:00<00:00, 206.04it/s]Loading weights:  42%|████▏     | 43/103 [00:00<00:00, 202.73it/s]Loading weights:  65%|██████▌   | 67/103 [00:00<00:00, 217.49it/s]Loading weights:  88%|████████▊ | 91/103 [00:00<00:00, 223.94it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 243.52it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 136, in handle_request
+    raise exc
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_backends/sync.py", line 126, in read
+    with map_exceptions(exc_map):
+  File "/usr/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/semantic-cache-rag/retime.py", line 23, in <module>
+    base_t.append(plain(q, LARGE_MODEL)["latency_ms"])
+  File "/root/semantic-cache-rag/app/rag.py", line 25, in answer
+    out = generate(query, chunks, model_name)
+  File "/root/semantic-cache-rag/app/llm.py", line 15, in generate
+    r = httpx.post(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_api.py", line 304, in post
+    return request(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_api.py", line 109, in request
+    return client.request(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+  File "/usr/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/root/semantic-cache-rag/.venv/lib/python3.10/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout: timed out

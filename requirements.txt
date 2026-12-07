@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+qdrant-client
+sentence-transformers
+httpx
+pytest
+numpy
+pandas
+matplotlib
+streamlit

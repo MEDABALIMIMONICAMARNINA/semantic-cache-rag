@@ -1,0 +1,54 @@
+nohup: ignoring input
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  72%|███████▏  | 74/103 [00:00<00:00, 725.68it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 748.14it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1/44 correct=1 33s  When did Apollo 11 land on the Moon?
+2/44 correct=1 70s  Who was the first person to walk on the Moon?
+3/44 correct=1 66s  Who was the first human in space?
+4/44 correct=1 68s  What was the first artificial satellite launched into o
+5/44 correct=1 63s  Which dog was the first animal to orbit Earth?
+6/44 correct=1 58s  Who was the first American woman in space?
+7/44 correct=1 59s  Who was the first American to orbit the Earth?
+8/44 correct=1 90s  Which rocket launched the Apollo missions to the Moon?
+9/44 correct=1 21s  Which space telescope was launched in 1990?
+10/44 correct=1 44s  Who was the first woman in space?
+11/44 correct=1 83s  Which Apollo mission suffered an oxygen tank explosion?
+12/44 correct=0 91s  Which Soviet and Russian space station was deorbited in
+13/44 correct=1 28s  Which country's Chandrayaan-3 landed near the lunar sou
+14/44 correct=1 66s  What was the first US space station, launched in 1973?
+15/44 correct=1 102s  Which rover landed on Mars in 2012?
+16/44 correct=0 67s  Which probe launched in 1977 is the farthest human-made
+17/44 correct=1 30s  Which space telescope launched in December 2021?
+18/44 correct=1 121s  Which company built the Falcon 9?
+19/44 correct=1 29s  Which probe flew past Pluto in 2015?
+20/44 correct=1 97s  Which planet does the moon Europa orbit?
+21/44 correct=1 60s  Why did Apollo 13 not land on the Moon?
+22/44 correct=1 65s  Explain what caused the Space Shuttle Challenger disast
+23/44 correct=1 11s  What caused the loss of Space Shuttle Columbia in 2003?
+24/44 correct=1 8s  Which two planets did Voyager 2 visit that Voyager 1 di
+25/44 correct=1 13s  Explain what the International Space Station is and whi
+26/44 correct=1 18s  Why was the early Hubble imagery flawed and how was it 
+27/44 correct=1 5s  What was the Viking program looking for on Mars?
+28/44 correct=1 18s  How did the Space Race begin and which country launched
+29/44 correct=1 8s  Compare Falcon 9 and Saturn V in terms of reusability.
+30/44 correct=1 14s  Which mission studied Saturn and its moons, and what di
+31/44 correct=1 10s  What is the Artemis program and what does it aim to do?
+32/44 correct=1 8s  In what year did Spirit and Opportunity land on Mars?
+33/44 correct=1 59s  What was the date of the first crewed lunar landing?
+34/44 correct=1 44s  Name the first human being to set foot on the lunar sur
+35/44 correct=1 9s  Which cosmonaut was the first person to travel to space
+36/44 correct=1 62s  What was the first man-made object placed in Earth orbi
+37/44 correct=1 6s  Which animal was sent into orbit aboard Sputnik 2?
+38/44 correct=1 43s  Who became the first American woman to fly to space?
+39/44 correct=1 61s  What launch vehicle carried astronauts to the Moon in t
+40/44 correct=0 23s  Which orbiting observatory launched in 1990 and was lat
+41/44 correct=1 10s  Which Russian space station was brought down in 2001?
+42/44 correct=1 5s  Which country landed a spacecraft near the Moon's south
+43/44 correct=1 1s  Which Mars rover touched down in 2012?
+44/44 correct=1 4s  Which probe did NASA send past Pluto in 2015?
+
+=== summary: results/full_v2.csv ===
+questions: 44
+accuracy:  93.2%
+total simulated cost: $ 0.0338
+cost per request:     $ 0.000768
+latency p50 / p95 (ms): 42492 / 96796

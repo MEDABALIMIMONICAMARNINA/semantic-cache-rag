@@ -1,0 +1,45 @@
+question,category,correct,latency_ms,tokens_in,tokens_out,cost,model,route,answer
+When did Apollo 11 land on the Moon?,simple,1,36110,909,20,9.290000000000001e-05,llama3.2:1b,simple,"[3] Apollo 11 landed on the Moon on July 20, 1969."
+Who was the first person to walk on the Moon?,simple,1,27800,911,6,9.17e-05,llama3.2:1b,simple,Neil Armstrong [1]
+Who was the first human in space?,simple,0,1787,962,13,9.75e-05,llama3.2:1b,simple,Alan Shepard was the first human in space. [1]
+What was the first artificial satellite launched into orbit?,simple,1,102064,1908,26,0.0010673,llama3.2:3b,escalated,Sputnik 1 was the first artificial satellite launched into orbit [1].
+Which dog was the first animal to orbit Earth?,simple,1,116957,1902,19,0.0010597,llama3.2:3b,escalated,Laika was the first animal to orbit Earth [2].
+Who was the first American woman in space?,simple,0,32820,929,9,9.380000000000002e-05,llama3.2:1b,simple,Valentina Tereshkova [1]
+Who was the first American to orbit the Earth?,simple,1,108342,1892,12,0.0010472,llama3.2:3b,escalated,John Glenn [2].
+Which rocket launched the Apollo missions to the Moon?,simple,1,102566,1804,22,0.0010088,llama3.2:3b,escalated,The Saturn V rocket launched the Apollo missions to the Moon. [1]
+Which space telescope was launched in 1990?,simple,1,32873,921,16,9.37e-05,llama3.2:1b,simple,The Hubble Space Telescope was launched in 1990. [1]
+Who was the first woman in space?,simple,1,22582,928,9,9.37e-05,llama3.2:1b,simple,Valentina Tereshkova [1]
+Which Apollo mission suffered an oxygen tank explosion?,simple,1,98648,1732,19,0.0009653,llama3.2:3b,escalated,Apollo 13 suffered an oxygen tank explosion [1].
+Which Soviet and Russian space station was deorbited in 2001?,simple,0,106764,1868,15,0.0010388,llama3.2:3b,escalated,I don't know based on the provided documents.
+Which country's Chandrayaan-3 landed near the lunar south pole in 2023?,simple,1,31767,884,22,9.06e-05,llama3.2:1b,simple,India's Chandrayaan-3 landed near the lunar south pole in 2023. [1]
+"What was the first US space station, launched in 1973?",simple,1,110856,1908,26,0.0010691,llama3.2:3b,escalated,"Skylab was the first US space station, launched in 1973 [2]."
+Which rover landed on Mars in 2012?,simple,1,116599,2032,13,0.0011252,llama3.2:3b,escalated,Curiosity rover [3].
+Which probe launched in 1977 is the farthest human-made object from Earth?,simple,1,113440,1966,29,0.001104,llama3.2:3b,escalated,The Voyager program [1] launched in 1977 is the farthest human-made object from Earth.
+Which space telescope launched in December 2021?,simple,1,33105,952,9,9.61e-05,llama3.2:1b,simple,The James Webb Space Telescope [1].
+Which company built the Falcon 9?,simple,1,88224,1612,11,0.0008931,llama3.2:3b,escalated,SpaceX [2].
+Which probe flew past Pluto in 2015?,simple,1,36029,1026,7,0.00010330000000000002,llama3.2:1b,simple,New Horizons [1]
+Which planet does the moon Europa orbit?,simple,1,98339,1774,14,0.0009843,llama3.2:3b,escalated,Europa orbits Jupiter [1].
+Why did Apollo 13 not land on the Moon?,complex,1,9862,893,37,0.00093,llama3.2:3b,complex,"Because the mission was aborted due to an explosion on board the spacecraft, and the crew had to use the lunar module as a lifeboat to return to Earth safely. [1]"
+Explain what caused the Space Shuttle Challenger disaster.,complex,1,226096,926,50,0.000976,llama3.2:3b,complex,"The primary cause of the Space Shuttle Challenger disaster was the failure of the primary and secondary O-ring seals in a joint in the right Space Shuttle Solid Rocket Booster (SRB), which was exacerbated by record-low temperatures on the morning of the launch."
+What caused the loss of Space Shuttle Columbia in 2003?,complex,1,49332,925,34,0.000959,llama3.2:3b,complex,A piece of the insulating foam broke off from the Space Shuttle external tank and struck the thermal protection system tiles on the orbiter's left wing. [1]
+Which two planets did Voyager 2 visit that Voyager 1 did not?,complex,1,21729,995,24,0.001019,llama3.2:3b,complex,"Voyager 2 visited Uranus and Neptune, while Voyager 1 visited Jupiter and Saturn. [2]"
+Explain what the International Space Station is and which agencies run it.,complex,1,8122,1028,47,0.001075,llama3.2:3b,complex,"The International Space Station is a space station in low Earth orbit, operated by five partner space agencies: NASA (United States), Roscosmos (Russia), ESA (Europe), JAXA (Japan), and CSA (Canada)."
+Why was the early Hubble imagery flawed and how was it fixed?,complex,1,65216,890,83,0.000973,llama3.2:3b,complex,"The early Hubble imagery was flawed due to a spherical aberration error in the main mirror, which was caused by a reflective null corrector that was not applied during the telescope's construction. The error was fixed by designing new optical components with the same error but in the opposite sense, to be added to the telescope at the servicing mission, effectively acting as ""spectacles"" to correct the spherical aberration."
+What was the Viking program looking for on Mars?,complex,1,74898,1484,26,0.0008305000000000001,llama3.2:3b,escalated,The Viking program was looking for signs of life on Mars.
+How did the Space Race begin and which country launched the first satellite?,complex,1,67217,933,79,0.001012,llama3.2:3b,complex,"The Space Race began on July 29, 1955, when the United States announced its intent to launch artificial satellites for the International Geophysical Year, and five days later, the Soviet Union responded by declaring they would also launch a satellite ""in the near future"". The Soviet Union launched the first artificial satellite, Sputnik 1, on October 4, 1957."
+Compare Falcon 9 and Saturn V in terms of reusability.,complex,1,63451,1003,17,0.00102,llama3.2:3b,complex,"Falcon 9 is reusable, while Saturn V was not. [2]"
+"Which mission studied Saturn and its moons, and what did it study?",complex,1,86002,1282,36,0.001318,llama3.2:3b,complex,"The Cassini-Huygens mission studied Saturn and its moons, specifically Titan, and it studied the planet and its system, including its rings and natural satellites. [3]"
+What is the Artemis program and what does it aim to do?,complex,1,62599,919,32,0.000951,llama3.2:3b,complex,The Artemis program is a Moon exploration program aimed at returning humans to the Moon for the first time since the Apollo program and building a permanent moonbase.
+In what year did Spirit and Opportunity land on Mars?,complex,1,92639,1960,13,0.0010883,llama3.2:3b,escalated,In the year 2004 [1].
+What was the date of the first crewed lunar landing?,paraphrase,0,26442,938,11,9.49e-05,llama3.2:1b,simple,"[1] December 24, 1968"
+Name the first human being to set foot on the lunar surface.,paraphrase,1,25593,913,6,9.190000000000001e-05,llama3.2:1b,simple,Neil Armstrong [1]
+Which cosmonaut was the first person to travel to space?,paraphrase,1,28443,967,21,9.880000000000002e-05,llama3.2:1b,simple,"Yuri Gagarin was the first person to travel to space. [1], [2]"
+What was the first man-made object placed in Earth orbit?,paraphrase,0,27240,945,16,9.61e-05,llama3.2:1b,simple,Apollo 8 made the first human mission to lunar orbit. [3]
+Which animal was sent into orbit aboard Sputnik 2?,paraphrase,1,28518,988,17,0.0001005,llama3.2:1b,simple,Laika was sent into orbit aboard Sputnik 2. [2]
+Who became the first American woman to fly to space?,paraphrase,0,26346,922,9,9.310000000000001e-05,llama3.2:1b,simple,Valentina Tereshkova [1]
+What launch vehicle carried astronauts to the Moon in the Apollo program?,paraphrase,1,28242,929,8,9.37e-05,llama3.2:1b,simple,The Saturn V rocket [1]
+Which orbiting observatory launched in 1990 and was later repaired by astronauts?,paraphrase,1,89639,1886,23,0.0010477000000000002,llama3.2:3b,escalated,The Hubble Space Telescope [2].
+Which Russian space station was brought down in 2001?,paraphrase,1,86383,1868,21,0.001034,llama3.2:3b,escalated,Mir [1].
+Which country landed a spacecraft near the Moon's south pole in 2023?,paraphrase,1,91825,1954,34,0.0010943,llama3.2:3b,escalated,India landed a spacecraft near the Moon's south pole in 2023 [1].
+Which Mars rover touched down in 2012?,paraphrase,1,42,0,0,0.0,cache,cache,Curiosity rover [3].
+Which probe did NASA send past Pluto in 2015?,paraphrase,1,30276,983,7,9.9e-05,llama3.2:1b,simple,New Horizons [1]

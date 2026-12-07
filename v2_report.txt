@@ -1,0 +1,10 @@
+system           n  accuracy   $/request   p50 ms   p95 ms  routes
+baseline        44     95.5%    0.000964    13426    88696
+full_final      44     86.4%    0.000643    62599   116599  {'simple': 17, 'complex': 10, 'escalated': 16, 'cache': 1}
+   cost change: -33%   p95 change: +31%   accuracy change: -9.1 pts
+full_v2_final   44     93.2%    0.000768    42492    96796  {'simple': 10, 'complex': 24, 'escalated': 9, 'cache': 1}
+   cost change: -20%   p95 change: +9%   accuracy change: -2.3 pts
+escalated | Which Soviet and Russian space station was deorbited in 2001? -> I don't know based on the provided documents.
+complex | Which probe launched in 1977 is the farthest human-made object from Earth? -> The farthest human-made object from Earth is not mentioned in the provided context passages.
+simple | Which orbiting observatory launched in 1990 and was later repaired by astronauts? -> The Orbiting Astronomical Observatory (OAO) program.
+DONE
