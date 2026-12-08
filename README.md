@@ -50,6 +50,14 @@ catches 7 of 40 paraphrases (18%). I deployed 0.90 for margin (5 of 40). An enti
 blocks 37 of 40 near-misses before the threshold applies but does not raise the hit rate.
 Exact repeats hit at about 1.0.
 
+## Dashboard
+
+![Dashboard page 1](docs/dashboard-page1.png)
+
+![Dashboard page 2](docs/dashboard-page2.png)
+
+Dashboard over all logged requests (eval runs, replay and tests), so these totals are not the headline results. Model-route latency is indicative only; cache-hit latency is reliable. [Full PDF](docs/dashboard.pdf)
+
 ## Quick start
 
 ```bash
