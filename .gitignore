@@ -7,3 +7,5 @@ __pycache__/
 data/docs/
 *.log
 nohup.out
+finish_v2.sh
+retime.py
